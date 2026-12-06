@@ -1,0 +1,62 @@
+{
+  "study_id": "AS-013",
+  "title": "Two Systematic Uncertainty Traps in the Gaia DR4 vari_microlensing Catalog, 105 Rescaled Astrometric Deflections, and Two Lensing Events Misfiled as Non-Single Stars",
+  "author": "Sean Russell",
+  "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
+  "catalog_audit": {
+    "n_total_vari_microlensing": 1359,
+    "n_with_paczynski3": 1275,
+    "n_p3_positive": 977,
+    "n_p3_negative_val": 298,
+    "n_p3_flag_negative": 634
+  },
+  "trap1_unrescaled_theta_e": {
+    "raw_snr_ge5": 244,
+    "raw_snr_ge5_gt15mas": 84,
+    "raw_snr_le_minus5": 74,
+    "raw_snr5_med_chi2dof": 12.49,
+    "gt15mas_med_chi2dof": 31.764,
+    "all_pos_med_chi2dof": 1.788,
+    "raw_snr5_dropped_below3_after_rescale": 94,
+    "max_raw_snr_false_alarm_sid": "4136722249644302848",
+    "max_theta_e_false_alarm_sid": "4063184030137581952"
+  },
+  "trap2_pegged_pi_e_errors": {
+    "east_eq_zero": 809,
+    "east_ieee754_eps": 238,
+    "east_empty_desert_1e12_to_1e4": 0,
+    "east_honest_gt_1e4": 312,
+    "north_eq_zero": 763,
+    "north_ieee754_eps": 223,
+    "north_empty_desert_1e12_to_1e4": 0,
+    "north_honest_gt_1e4": 373,
+    "events_both_pegged": 864,
+    "events_one_pegged": 305,
+    "events_any_pegged": 1169,
+    "events_both_honest": 190,
+    "pct_any_pegged": 86.02,
+    "pct_both_pegged": 63.58
+  },
+  "clean_astrometric_catalog": {
+    "n_clean_both_branches": 105,
+    "n_plus_u0_branch": 56,
+    "n_minus_u0_branch": 49,
+    "n_blended_zero": 105,
+    "n_erass1_hits": 0,
+    "n_nvss_hits": 0,
+    "n_pulsar_hits": 0,
+    "n_both_honest_2d_pi_e": 25,
+    "n_dark_lens_contrast_lt0": 6
+  },
+  "nss_cross_audit_ghosts": {
+    "n_tbo_overlap": 1,
+    "n_accel_overlap": 1,
+    "n_vim_overlap": 0,
+    "tbo_ghost_sid": "5935651468861977344",
+    "tbo_ghost_period_d": 1169.21,
+    "tbo_ghost_significance": 6.66,
+    "accel_ghost_sid": "5842035376687579904",
+    "accel_ghost_type": "JerkColour",
+    "accel_ghost_significance": 9.35
+  }
+}

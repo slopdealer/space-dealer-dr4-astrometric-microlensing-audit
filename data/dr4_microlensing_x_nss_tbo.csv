@@ -1,0 +1,2 @@
+source_id,solution_type,period,eccentricity,significance,gof,tuwe,semi_major_axis,inclination,mass_function,paczynski0_tmax,paczynski0_te,paczynski0_u0,paczynski3_einstein_radius,paczynski3_einstein_radius_error,paczynski3_chi2_dof
+5935651468861977344,Orbital,1169.213346269362,0.3682148418111247,6.663305,1.8744031,1.0304408,0.2809074514023895,120.04707172016784,,2803.2464840738103,59.811123,1.167513901146798,-0.25307322,0.1799387,2.2596617

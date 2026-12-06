@@ -1,0 +1,2 @@
+source_id,solution_type,significance,gof,tuwe,acceleration_ra,acceleration_dec,acceleration_ra_error,acceleration_dec_error,blended,paczynski0_tmax,paczynski0_te,paczynski0_u0,paczynski3_einstein_radius,paczynski3_einstein_radius_error,paczynski3_chi2_dof
+5842035376687579904,JerkColour,9.349307,21.647247,0.9667442,-0.1594895081079695,0.0053952238459464,0.017265454,0.019120624,0,3204.2869571154006,26.546038,0.2213261757001089,2.8850634,0.09837263,2.310922
