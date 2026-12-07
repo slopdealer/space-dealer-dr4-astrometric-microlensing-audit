@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the catalogs, figures, or verification scripts from Space Dealer study AS-013, please cite this archive."
+title: "Two Systematic Uncertainty Traps in the Gaia DR4 vari_microlensing Catalog, 105 Rescaled Astrometric Deflections, and Two Lensing Events Misfiled as Non-Single Stars (AS-013)"
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+date-released: "2026-12-07"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-astrometric-microlensing-audit"
+url: "https://slopdealer.com/research/papers/as-013/"
+keywords:
+  - Gaia DR4
+  - astronomy
+  - open data
+  - Space Dealer
+  - astrometric microlensing
+  - catalog systematics
