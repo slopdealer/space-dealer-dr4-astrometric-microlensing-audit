@@ -1,0 +1,27 @@
+{
+  "title": "Two Systematic Uncertainty Traps in the Gaia DR4 vari_microlensing Catalog, 105 Rescaled Astrometric Deflections, and Two Lensing Events Misfiled as Non-Single Stars (AS-013)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-013 (Slop Dealer Research Institute, Perth, WA, Australia). Gaia Data Release 4 publishes its first dedicated astrometric microlensing table, gaiadr4.varimicrolensing (1,359 events), pairing photometric Paczynski light-curve parameters (paczynski0, paczynski1, and 2D annual microlensing parallax paczynski2) with along-scan astrometric Einstein-radius fits (paczynski3). In principle, combining the angular Einstein radius thetaE with the 2D microlensing parallax piE directly measures the lens mass ML = thetaE / (kappa piE) (with kappa = 8.144 mas / Msun) for isolated stellar remnants, free-floating black holes, white dwarfs, and brown dwarfs that emit little or no light. Auditing all 1,359 rows of gaiadr4.varimicrolensing end-to-end exposes two severe systematic uncertainty traps that silently corrupt naive catalog queries and automated mass estimates, alongside a subtle sign-convention pitfall: 1. Trap 1 (Unrescaled astrometric thetaE uncertainties): Formal paczynski3einsteinradiuserror values are not scaled by sqrt(paczynski3chi2dof). A standard thetaE / sigma >= 5 cut selects 244 events whose median reduced chi-squared is 12.49, including 84 (34.4%) claiming physically implausible Galactic Einstein radii above 15 mas (peaking at 190.71 +/- 2.01 mas at 94.9 sigma on DR4 4063184030137581952 and 87.47 +/- 0.62 mas at 140.0 sigma, chi2dof = 276.34 on DR4 4136722249644302848), plus 74 events claiming negative Einstein radii at <= -5 sigma. Rescaling uncertainties by sqrt(max(1, chi2dof)) immediately collapses 94 of 244 (38.5%). Full interactive paper and figures: https://slopdealer.com/research/papers/as-013/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "astrometric microlensing",
+    "catalog systematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-013/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
