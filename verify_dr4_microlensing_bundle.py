@@ -153,7 +153,7 @@ def main() -> int:
     # C16: Public-hygiene leak scan across text files
     bad_toks = ["H:" + chr(92) + "Projects", "C:" + chr(92) + "Users", "/opt/" + "zkgolf", "Astro" + "Core", "Astro" + "Guard", "GPU" + "ceratops", chr(8212)]
     leaks = []
-    for p in ROOT.rglob("*"):
+    for p in [q for q in ROOT.rglob("*") if ".git" not in q.parts]:
         if p.is_file() and p.suffix.lower() in {".md", ".py", ".json", ".csv", ".txt"} and p.name != Path(__file__).name:
             txt = p.read_text(encoding="utf-8", errors="ignore")
             for tok in bad_toks:
@@ -161,7 +161,7 @@ def main() -> int:
                     leaks.append(f"{p.name}:{repr(tok)}")
     checks.append(("C16_public_hygiene_scan", len(leaks) == 0, f"leaks={len(leaks)}"))
 
-    passed = sum(1 for _, ok, _ in checks)
+    passed = sum(1 for _, ok, _ in checks if ok)
     for name, ok, detail in checks:
         print(f"[{'PASS' if ok else 'FAIL'}] {name}: {detail}")
     print(f"\nSUMMARY: {passed}/{len(checks)} PASS")
