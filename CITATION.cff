@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use the catalogs, figures, or verification scripts from Space Dealer study AS-013, please cite this archive."
-title: "Two Systematic Uncertainty Traps in the Gaia DR4 vari_microlensing Catalog, 105 Rescaled Astrometric Deflections, and Two Lensing Events Misfiled as Non-Single Stars (AS-013)"
+title: "Two uncertainty traps in the Gaia DR4 microlensing catalogue, 105 deflections that survive error rescaling, and two events with non-single-star solutions (AS-013)"
 type: dataset
 authors:
   - family-names: Russell
