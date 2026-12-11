@@ -1,7 +1,7 @@
 {
   "title": "Two uncertainty traps in the Gaia DR4 microlensing catalogue, 105 deflections that survive error rescaling, and two events with non-single-star solutions (AS-013)",
   "upload_type": "dataset",
-  "description": "An audit of all 1,359 events in the Gaia DR4 vari_microlensing table finds two error traps: Einstein-radius errors are not scaled by fit quality (94 of 244 apparent 5 sigma deflections fall below 3 sigma once rescaled), and in 1,169 events (86%) the microlensing-parallax errors are exactly zero or at machine precision. Rescaled cuts leave 105 astrometric deflections, 25 with usable parallax errors, and recover the published lenses Donnisia and DR4 5254312773454650880 (Kaczmarek et al. 2026). Four further lens-mass solutions (about 0.75, 0.81 and 2.5 solar masses, and one of about 57 Jupiter masses) are candidates only: the remnant readings rest on median masses or low-significance parallaxes, and the lowest-mass fit has a blend fraction that a brown dwarf cannot explain. Two events also carry Gaia non-single-star solutions; for DR4 5935651468861977344 no astrometric deflection is detected, so which table is wrong is open. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-013/",
+  "description": "An audit of all 1,359 events in the Gaia DR4 vari_microlensing table finds two error traps: Einstein-radius errors are not scaled by fit quality (94 of 244 apparent 5 sigma deflections fall below 3 sigma once rescaled), and in 1,169 events (86%) the microlensing-parallax errors are exactly zero or at machine precision. Rescaled cuts leave 105 astrometric deflections, 25 with usable parallax errors, and recover the published lenses Donnisia and DR4 5254312773454650880 (Kaczmarek et al. 2026). Four further lens-mass solutions (about 0.75, 0.81 and 2.5 solar masses, and one of about 57 Jupiter masses) are candidates only: the remnant readings rest on median masses or low-significance parallaxes, and the lowest-mass fit has a blend fraction that a brown dwarf cannot explain. Two events also carry Gaia non-single-star solutions; for DR4 5935651468861977344 no astrometric deflection is detected, so which table is wrong is open. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-013/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -24,5 +24,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }

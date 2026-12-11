@@ -6,6 +6,8 @@
 **Published:** 2026-12-07  
 **Paper:** https://slopdealer.com/research/papers/as-013/
 
+> **Catalogue audit notice (11 December 2026).** 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Headline Findings
 
 1. **Trap 1 (Unrescaled astrometric Einstein-radius uncertainties):** Across all `1,359` sources in `gaiadr4.vari_microlensing` (`1,275` with `paczynski3_einstein_radius`, `977` positive, `298` negative), `244` events (`19.1%`) claim formal `theta_E / sigma >= 5.0` (median `paczynski3_chi2_dof = 12.49`), including `84` (`34.4%`) claiming physically implausible `theta_E > 15 mas` (up to `190.71 +/- 2.01 mas` at `94.9 sigma` and `87.47 +/- 0.62 mas` at `140.0 sigma`; median `chi2_dof = 31.76` vs `1.79` overall), plus `74` negative Einstein radii at `<= -5.0 sigma`. Rescaling by `sqrt(max(1, chi2_dof))` drops `94 / 244` (`38.5%`) below `3 sigma`. Conversely, `paczynski3_flag_negative = True` encodes the `-u_0` impact-parameter sign branch (`49 / 105` clean lenses, including `Izanamisia` and `Donnisia`) and must not be filtered out as a defect flag.
@@ -20,6 +22,17 @@ python verify_dr4_microlensing_bundle.py
 ```
 
 Expected output: `SUMMARY: 16/16 PASS`.
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `2929944672635931264` | Gaia DR4 2929944672635931264 | Not in the site catalogue | This event was reported as the transient AT 2018gfm in 2018. The lens mass is reported here. |
+| `5338268560822425472` | Gaia DR4 5338268560822425472 | Not in the site catalogue | This microlensing event is already in the Gaia DR3 microlensing catalogue (Wyrzykowski et al. 2023) and in OGLE as GD1368.05.03561, so it is not unreported. The lens mass is reported here. |
 
 ## Acknowledgements
 

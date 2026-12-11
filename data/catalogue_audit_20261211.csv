@@ -1,0 +1,3 @@
+gaia_dr4_source_id,name_in_study,status_before,status_now,note
+2929944672635931264,Gaia DR4 2929944672635931264,Not in the site catalogue,Not in the site catalogue,This event was reported as the transient AT 2018gfm in 2018. The lens mass is reported here.
+5338268560822425472,Gaia DR4 5338268560822425472,Not in the site catalogue,Not in the site catalogue,"This microlensing event is already in the Gaia DR3 microlensing catalogue (Wyrzykowski et al. 2023) and in OGLE as GD1368.05.03561, so it is not unreported. The lens mass is reported here."
